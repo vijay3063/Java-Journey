@@ -1,0 +1,20 @@
+n1 -> n2 -> n3 -> n4 ......... n^n
+in the  singleLinkedListLL, the Class contains :
+Node {
+    int value;
+    Node head;
+    Node tail;
+}
+
+
+n1 <-> n2 <-> n3 <-> n4 <-> .............. n^n
+in the DoublyLinkedList, the class Contains :
+Node {
+    int value;
+    Node next;
+    Node prev;
+}
+
+Single LinkedList using recursion:
+1. void return type & make change in LinkedList
+2. Node return type that return the List node to change the structure 

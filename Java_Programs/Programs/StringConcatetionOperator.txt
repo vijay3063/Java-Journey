@@ -1,0 +1,35 @@
+import java.util.ArrayList; 
+public class Main{
+    public static void main(String[] args){
+        System.out.println('a'+'b');
+        System.out.println("v"+"i");
+        System.out.println((char)('a'+3));
+        
+        System.out.println("a"+1);
+        //this is same as after few steps: "a" + "1"
+        //integer will be converted to Integer that will call toString()
+        
+        System.out.println("vijay"+"_vardhan"+1);
+        System.out.println("Vijay"+new ArrayList<>());
+        System.out.println("Vijay"+new Integer(29));
+        //it will not work --> System.out.println(new ArrayList<>() + new Integer(29));
+        // and entire result will be String type, because '+' operator in JAVA, you can only use with Premitive, with all the
+        //cimplex objects as well as even single type String should be there
+        System.out.println(new ArrayList<>()+""+new Integer(29));
+    }
+}
+
+
+There are many format specifiers we can use, here are some
+common onces:
+%c - Character
+%d - Decimal number(base 10)
+%e - Exponential floating point number
+%f - Floating point number
+%i - Intreger (base 10)
+%o - Octral number (base 8)
+%s - String
+%u - Unsigned decimal (integer) number
+%x - Haxadecimal number (base 16)
+%t - Data/time
+%n - Newline
